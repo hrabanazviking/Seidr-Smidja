@@ -83,3 +83,27 @@ desktop.ini
 # Symlinked binary assets (point outside repo)
 data/hoard/bases/*.vrm
 data/hoard/bases/*.fbx
+
+# --- user-data guard (Volmarr ecosystem law, 2026-11-26: user data is never committed) ---
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials.*
+*secret*
+*.token
+intake.token
+.vault_key
+vault.json.enc
+vault_meta.json
+.kista/
+*.db
+*.sqlite
+*.sqlite3
+chat-logs/
+chat_logs/
+transcripts/
+sessions/
+saves/
+*.log
